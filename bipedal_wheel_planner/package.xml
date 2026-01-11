@@ -57,6 +57,7 @@
     <depend>tf2_ros</depend>
     <depend>nav_msgs</depend>
     <depend>bipedal_wheel_msgs</depend>
+    <depend>ocs2_robotic_tools</depend>
 
     <!-- The export tag contains other, unspecified, tags -->
     <export>

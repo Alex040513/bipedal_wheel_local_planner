@@ -13,6 +13,7 @@ find_package(catkin REQUIRED
         tf2_ros
         nav_msgs
         bipedal_wheel_msgs
+        ocs2_robotic_tools
 )
 
 find_package(Boost REQUIRED COMPONENTS
